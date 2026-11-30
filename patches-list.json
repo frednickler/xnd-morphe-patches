@@ -1072,6 +1072,34 @@
       "options": []
     },
     {
+      "name": "Free IAP",
+      "description": "Unlocks all in-app purchases for free.",
+      "default": true,
+      "dependencies": [
+        "RawResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.trueaxis.truesurf",
+          "name": "True Surf",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#0099CC",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "1.2.32",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Free Rewarded Ads",
       "description": "The \"watch a video\" buttons pay out instantly. Tap one and you get the cash, repair or ticket reward without any ad or wait.",
       "default": true,
@@ -4106,6 +4134,32 @@
           "targets": [
             {
               "version": "1.104.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Premium",
+      "description": "Unlocks Swellnet Pro / Premium surf forecasts, high-definition camera feeds, and removes ads.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "com.app.swellnet",
+          "name": "Swellnet",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#57C1CC",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.3.1",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
