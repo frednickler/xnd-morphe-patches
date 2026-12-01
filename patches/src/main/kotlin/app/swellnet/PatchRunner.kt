@@ -32,7 +32,7 @@ fun main() {
             tempDir,
             null,
             null,
-            false,
+            true, // ignoreCompatibility = true
             emptySet(),
             BytecodeMode.FULL,
             noopVerifier
